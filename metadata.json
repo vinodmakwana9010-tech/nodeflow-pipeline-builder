@@ -1,0 +1,6 @@
+{
+  "name": "NodeFlow Pipeline Builder",
+  "description": "A professional drag-and-drop pipeline builder with dynamic node logic and backend validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
